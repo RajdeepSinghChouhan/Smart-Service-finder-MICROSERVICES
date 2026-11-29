@@ -69,15 +69,14 @@ https://smart-service-finder-frontend.vercel.app/
 
 ```text
 src
-
+├── api
 ├── components
-├── pages
-├── services
 ├── context
+├── data
 ├── hooks
+├── lib
+├── routes-guards
 ├── routes
-├── types
-├── assets
 └── utils
 ```
 
