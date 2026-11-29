@@ -163,7 +163,7 @@ LinkedIn:
 https://www.linkedin.com/in/rajdeep-chouhan-5ab5a2328/
 
 Backend Repository:
-https://github.com/RajdeepSinghChouhan/Smart-Service-finder-MICROSERVICES
+https://github.com/RajdeepSinghChouhan/Smart-Service-finder-MICROSERVICES/tree/main/backend
 
 Live Application:
 https://smart-service-finder-frontend.vercel.app/
